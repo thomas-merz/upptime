@@ -98,9 +98,9 @@
     "slug": "bitwarden",
     "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "99.32%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 690,
     "timeDay": 599,
@@ -108,8 +108,7 @@
     "timeMonth": 699,
     "timeYear": 710,
     "dailyMinutesDown": {
-      "2026-02-02": 16,
-      "2026-12-03": 10
+      "2026-02-02": 16
     }
   },
   {

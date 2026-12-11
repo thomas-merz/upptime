@@ -32,7 +32,7 @@
     "timeDay": 605,
     "timeWeek": 537,
     "timeMonth": 566,
-    "timeYear": 689,
+    "timeYear": 688,
     "dailyMinutesDown": {
       "2026-07-26": 53
     }
@@ -52,7 +52,7 @@
     "timeDay": 600,
     "timeWeek": 634,
     "timeMonth": 701,
-    "timeYear": 791,
+    "timeYear": 790,
     "dailyMinutesDown": {}
   },
   {
@@ -126,7 +126,7 @@
     "timeDay": 819,
     "timeWeek": 4090,
     "timeMonth": 2661,
-    "timeYear": 1214,
+    "timeYear": 1215,
     "dailyMinutesDown": {
       "2026-01-20": 49,
       "2026-01-21": 37,
@@ -179,17 +179,17 @@
     "url": "$URL_DMDWH",
     "icon": "https://s3-symbol-logo.tradingview.com/microstrategy--big.svg",
     "slug": "dm-dwh",
-    "status": "up",
+    "status": "down",
     "uptime": "99.88%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.91%",
     "time": 714,
-    "timeDay": 770,
-    "timeWeek": 689,
-    "timeMonth": 698,
-    "timeYear": 689,
+    "timeDay": 719,
+    "timeWeek": 686,
+    "timeMonth": 697,
+    "timeYear": 688,
     "dailyMinutesDown": {
       "2026-01-24": 115,
       "2026-02-01": 65,
@@ -199,7 +199,8 @@
       "2026-04-17": 21,
       "2026-05-23": 77,
       "2026-08-21": 16,
-      "2026-08-23": 47
+      "2026-08-23": 47,
+      "2026-12-11": 1
     }
   },
   {
@@ -255,7 +256,7 @@
     "timeDay": 1290,
     "timeWeek": 1134,
     "timeMonth": 1089,
-    "timeYear": 949,
+    "timeYear": 948,
     "dailyMinutesDown": {}
   },
   {
@@ -291,7 +292,7 @@
     "timeDay": 1991,
     "timeWeek": 1859,
     "timeMonth": 2001,
-    "timeYear": 2878,
+    "timeYear": 2875,
     "dailyMinutesDown": {
       "2026-03-05": 23,
       "2026-03-06": 78,
@@ -465,7 +466,7 @@
     "timeDay": 1531,
     "timeWeek": 1178,
     "timeMonth": 1306,
-    "timeYear": 1305,
+    "timeYear": 1304,
     "dailyMinutesDown": {
       "2026-07-11": 140,
       "2026-09-19": 60,
@@ -582,7 +583,7 @@
     "timeDay": 1974,
     "timeWeek": 1671,
     "timeMonth": 1590,
-    "timeYear": 1356,
+    "timeYear": 1355,
     "dailyMinutesDown": {
       "2026-03-19": 36
     }

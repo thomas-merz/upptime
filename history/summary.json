@@ -179,17 +179,17 @@
     "url": "$URL_DMDWH",
     "icon": "https://s3-symbol-logo.tradingview.com/microstrategy--big.svg",
     "slug": "dm-dwh",
-    "status": "down",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.62%",
+    "uptimeWeek": "99.80%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.91%",
     "time": 697,
-    "timeDay": 536,
-    "timeWeek": 618,
-    "timeMonth": 668,
-    "timeYear": 684,
+    "timeDay": 610,
+    "timeWeek": 628,
+    "timeMonth": 670,
+    "timeYear": 685,
     "dailyMinutesDown": {
       "2026-01-24": 115,
       "2026-02-01": 65,
@@ -200,7 +200,7 @@
       "2026-05-23": 77,
       "2026-08-21": 16,
       "2026-08-23": 47,
-      "2026-12-18": 1
+      "2026-12-18": 20
     }
   },
   {
